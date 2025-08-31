@@ -1,0 +1,233 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* css variables */
+:root{
+    --primary-font-family : "Ubuntu", sans-serif;
+    --primary-bg-color : rgb(17, 17, 17);
+    --primary-text-color : white;
+}
+
+/* add dark theme */
+
+.dark-theme{
+    --primary-bg-color : rgb(255, 255, 255);
+    --primary-text-color : rgb(18, 18, 18);
+    font-optical-sizing : auto;
+    transition: all 3s;
+}
+
+
+
+/* declared font,bg,clr variables */
+
+body{
+    height: 100%;
+    font-family: var(--primary-font-family);
+    background-color: var(--primary-bg-color);
+    font-optical-sizing: auto;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* Image Parallax */
+
+.cover-image{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    background-image: url('https://www.thrustzone.com/wp-content/uploads/2025/08/BE6_Batman_Edition_Banner_Desktop.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /*parallax*/
+}
+
+
+
+/* add header styling here */
+
+#site-header span{
+    color: red;
+}
+
+.is--nav{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: var(--primary-bg-color);
+    transition: all 3s;
+}
+
+
+#site-header{
+    width: 100%;
+    z-index: 10;
+    text-align: center;
+    color: white;
+    background-color: var(--primary-bg-color);
+
+}
+
+.site-nav{
+        display: flex;
+        justify-content:space-between;
+        align-items: center;
+        padding: 2rem 0rem;
+        border-bottom: var(--primary-text-color) 1px solid;
+        color: var(--primary-text-color);
+        margin: 0 2rem;
+
+    }
+
+.site-nav ul{
+    display: flex;
+    gap: 1rem;
+    list-style: none;  
+}
+
+.site-nav ul li{
+    color: var(--primary-text-color);
+    text-transform:  uppercase;
+}
+
+.site-nav ul li:hover{
+    color:red ;
+}
+
+ 
+/* site title styling */
+
+.site-nav .site-title{
+    font-size: 1.8vw;
+    font-weight: 700;
+    letter-spacing: -1px;
+    /* transform: translateY(-140px); */
+}
+
+/* copyright styling */
+
+.site-nav .copy-right{
+    text-transform: uppercase;
+    font-size: 1.6vw;
+    font-weight: 500;
+}
+
+
+
+
+/* Style Main tag */
+#site-main .discover{
+    display: flex;
+    justify-content: center;
+}
+
+#site-main .discover .container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 8.79rem;
+    text-align: center;
+}
+
+#site-main .discover .container .slide h1{
+    display: block;
+    font-size: 13.8vw;
+    font-weight: 700;
+    color: var(--primary-text-color);
+    letter-spacing: -10px;
+    line-height: 0.8;
+}
+
+#site-main .discover .container .slide{
+    width: 60vw;
+    max-width: 60vw;
+    margin: 2px;
+    background-color: red;
+}
+
+#site-main .image-section .cover{
+    /* position: relative; */
+    height: 130vh;
+    margin-bottom: 50px;
+}
+
+#site-main .image-section .cover img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top : -8%;
+    left: 0;
+    clip-path: circle(20% at 50% 50%);
+} 
+
+#site-main #furniture-section{
+    position: 100vh;
+    position: relative;
+    margin: 0 2rem;
+}
+
+#site-main #furniture-section .furniture-title{
+    bottom: 0;
+    font-size: 14vw;
+    font-weight: 700;
+    letter-spacing: -5px;
+    color: var(--primary-text-color);
+    margin-bottom: 1rem;
+}
+
+
+.grid-wrapper{
+    width: 100%;
+    height: 100vh;
+
+}
+
+.grid-items{
+    display: flex;
+    justify-content: space-between;
+    align-items:end ;
+    gap: 8vw;
+}
+
+
+.grid-items .box > img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.grid-items .box > img > *{
+    flex: 1;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.grid-items .box > .img1{
+    aspect-ratio: 1/1.8;
+    flex-basis: 120px;
+    transform: translateY(40%);
+}
+.grid-items .box > .img2{
+    aspect-ratio: 1/1.2;
+    flex-basis: 100px;
+    transform: translateY(40%);
+}
+.grid-items .box > .img2{
+    aspect-ratio: 1/1;
+    transform: translateY(-120%);
+}
+.grid-items .box > .img3{
+    aspect-ratio: 1/1.4;
+    flex-basis: 200px;
+    transform: translateY(60%);
+}
